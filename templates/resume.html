@@ -1,27 +1,64 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Resume</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Resume Builder</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
 </head>
-<body>
 
-<h1>Your Resume</h1>
+<body class="resume-page">
 
-<h2>{{ name }}</h2>
-<p><b>Email:</b> {{ email }}</p>
-<p><b>Phone:</b> {{ phone }}</p>
+<div class="container">
 
-<h3>Education</h3>
-<p>{{ education }}</p>
+    <h1 style="text-align:center;">📄 Your Resume</h1>
+    <br>
 
-<h3>Skills</h3>
-<p style="white-space:pre-line;">{{ skills }}</p>
+    <table style="width:100%; font-size:20px; border-spacing:15px;">
+        <tr>
+            <td><b>Name</b></td>
+            <td>: {{ name }}</td>
+        </tr>
 
-<h3>Projects</h3>
-<p style="white-space:pre-line;">{{ projects }}</p>
+        <tr>
+            <td><b>Email</b></td>
+            <td>: {{ email }}</td>
+        </tr>
 
-<h3>Experience</h3>
-<p>{{ experience }}</p>
+        <tr>
+            <td><b>Phone</b></td>
+            <td>: {{ phone }}</td>
+        </tr>
+
+        <tr>
+            <td><b>Education</b></td>
+            <td>: {{ education }}</td>
+        </tr>
+
+        <tr>
+            <td><b>Skills</b></td>
+            <td>: {{ skills }}</td>
+        </tr>
+
+        <tr>
+            <td><b>Projects</b></td>
+            <td>: {{ projects }}</td>
+        </tr>
+
+        <tr>
+            <td><b>Experience</b></td>
+            <td>: {{ experience }}</td>
+        </tr>
+    </table>
+
+    <br><br>
+
+    <div style="text-align:center;">
+        <a href="/" class="back-btn">← Back to Builder</a>
+    </div>
+
+</div>
 
 </body>
 </html>
